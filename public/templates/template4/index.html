@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">{{name}}</span>
+        </div>
+        <div class="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <!-- Home Section -->
+        <section id="home" class="home-section scroll-animate">
+            <div class="home-container">
+                <div class="text">
+                    <h1>Hi, I'm <span class="highlight-name">{{name}}</span></h1>
+                    <p>{{tagline}}</p>
+                    <p>{{bio}}</p>
+                </div>
+                <div class="image">
+                    <img src="{{profileImage}}" alt="{{name}}">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-animate">
+            <div class="about-container">
+                <div class="about-text">
+                    <h1>About Me</h1>
+                    <div class="about-labels">
+                        <span class="label">💻 Full-Stack Developer</span>
+                        <span class="label">🎓 {{education}}</span>
+                        <span class="label">💼 {{experienceTitle}}</span>
+                    </div>
+                    <h3>Passionate Developer & Creative Thinker</h3>
+                    <p>{{aboutIntro}}</p>
+                    
+                    <div class="tech-stack">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-category">
+                            <h4>Frontend</h4>
+                            <div class="tech-items">
+                                <span class="tech-item"><i class="fab fa-react"></i> React</span>
+                                <span class="tech-item"><i class="fab fa-html5"></i> HTML5</span>
+                                <span class="tech-item"><i class="fab fa-css3-alt"></i> CSS3</span>
+                                <span class="tech-item"><i class="fab fa-js"></i> JavaScript</span>
+                                <span class="tech-item"><i class="fab fa-angular"></i> Angular</span>
+                            </div>
+                        </div>
+                        <div class="tech-category">
+                            <h4>Backend / Database</h4>
+                            <div class="tech-items">
+                                <span class="tech-item"><i class="fab fa-node-js"></i> Node.js</span>
+                                <span class="tech-item"><i class="fas fa-server"></i> Express.js</span>
+                                <span class="tech-item"><i class="fas fa-flask"></i> Flask</span>
+                                <span class="tech-item"><i class="fas fa-database"></i> PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="tech-category">
+                            <h4>Tools</h4>
+                            <div class="tech-items">
+                                <span class="tech-item"><i class="fab fa-figma"></i> Figma</span>
+                                <span class="tech-item"><i class="fab fa-github"></i> GitHub</span>
+                                <span class="tech-item"><i class="fas fa-paper-plane"></i> Postman</span>
+                            </div>
+                        </div>
+                        <div class="tech-category">
+                            <h4>Deployment</h4>
+                            <div class="tech-items">
+                                <span class="tech-item"><i class="fas fa-fire"></i> Firebase</span>
+                                <span class="tech-item"><i class="fab fa-aws"></i> AWS</span>
+                                <span class="tech-item"><i class="fas fa-cloud"></i> Render</span>
+                                <span class="tech-item"><i class="fas fa-bolt"></i> Vercel</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cv-section">
+                        <a href="#" download class="cv-button">Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-animate">
+            <h2>My Projects</h2>
+            <div class="carousel-container">
+                <button class="arrow left">❮</button>
+                <div class="projects-wrapper">
+                    <div class="projects-container">
+                        <div class="slide">
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x300" alt="Project 1" class="project-img">
+                                <div class="project-info">
+                                    <h3>University Event Management System</h3>
+                                    <p>A web application to manage university events, built with Angular and Node.js.</p>
+                                    <div class="project-links">
+                                        <a href="#" target="_blank">GitHub Frontend</a>
+                                        <a href="#" target="_blank">GitHub Backend</a>
+                                        <a href="#" target="_blank">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x300" alt="Project 2" class="project-img">
+                                <div class="project-info">
+                                    <h3>Company Demo Website</h3>
+                                    <p>Built using React and Material-UI, ensuring a fast, responsive, and user-friendly experience.</p>
+                                    <div class="project-links">
+                                        <a href="#" target="_blank">GitHub Frontend</a>
+                                        <a href="#" target="_blank">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x300" alt="Project 3" class="project-img">
+                                <div class="project-info">
+                                    <h3>Cloud Stack</h3>
+                                    <p>Built a mobile app using React Native.</p>
+                                    <div class="project-links">
+                                        <a href="#" target="_blank">GitHub Frontend</a>
+                                        <a href="#" target="_blank">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x300" alt="Project 4" class="project-img">
+                                <div class="project-info">
+                                    <h3>E-commerce Website</h3>
+                                    <p>Built a multipage e-commerce website using HTML, CSS, and JavaScript.</p>
+                                    <div class="project-links">
+                                        <a href="#" target="_blank">GitHub Frontend</a>
+                                        <a href="#" target="_blank">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x300" alt="Project 5" class="project-img">
+                                <div class="project-info">
+                                    <h3>Plazer Web Portal</h3>
+                                    <p>Built with ReactJS, NestJS, PostgreSQL.</p>
+                                    <div class="project-links">
+                                        <a href="#" target="_blank">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x300" alt="Project 6" class="project-img">
+                                <div class="project-info">
+                                    <h3>Food Ordering Website</h3>
+                                    <p>Built with React JS, leveraging the power of React to create dynamic and interactive user interfaces.</p>
+                                    <div class="project-links">
+                                        <a href="#" target="_blank">LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="arrow right">❯</button>
+            </div>
+            <div class="dots-container"></div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section scroll-animate">
+            <div class="services-container">
+                <h1>My Services</h1>
+                <div class="services-cards">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Web Development</h3>
+                        <p>Building responsive and interactive websites with modern technologies like React, Angular, and Node.js.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-database"></i></div>
+                        <h3>Backend & Database</h3>
+                        <p>Creating scalable backend systems, REST APIs, and managing databases using PostgreSQL and Firebase.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Mobile & Full-Stack Solutions</h3>
+                        <p>Developing cross-platform applications and full-stack solutions that deliver seamless user experiences.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fab fa-instagram"></i></div>
+                        <h3>Social Media Post Design</h3>
+                        <p>Designing visually appealing and engaging social media posts and banners for platforms like Instagram, Facebook, and LinkedIn.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                        <h3>CV / Resume Design</h3>
+                        <p>Creating professional, modern CVs and resumes that highlight skills, experience, and projects to stand out to recruiters.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+                        <h3>Logo Design</h3>
+                        <p>Designing unique and memorable logos that represent your brand identity effectively.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-animate">
+            <div class="contact-container">
+                <h2 class="contact-title">Get in Touch</h2>
+                <p class="contact-text">I'd love to hear from you! Whether you have a project idea, want to collaborate, or just say hello, feel free to reach out. I'm always open to new opportunities, creative ideas, or even just a friendly chat. Your message is important, and I'll make sure to get back to you as soon as possible.</p>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> {{email}}</p>
+                    <p><strong>Phone:</strong> {{phone}}</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

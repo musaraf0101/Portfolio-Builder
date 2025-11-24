@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">{{name}}</div>
+                <div class="menu-toggle">☰</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <img src="{{profileImage}}" alt="{{name}}" class="profile-pic">
+                <h1>Hello, I'm {{name}}</h1>
+                <p>{{tagline}}</p>
+                <div class="btn-container">
+                    <a href="#" target="_blank" download class="btn" style="background-color: #5b6e79; margin-left: 15px;">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                    <a href="#contact" class="btn" style="background-color: transparent; border: 2px solid white; margin-left: 15px;">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="profile-photo-container">
+                        <img src="{{profileImage}}" alt="{{name}}" class="profile-photo">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>{{education}}</h3>
+                    <p>{{bio}}</p>
+                    <p>{{aboutIntro}}</p>
+                    
+                    <div class="tech-stack-section">
+                        <h4>Tech Stack</h4>
+                        
+                        <div class="tech-category">
+                            <h5>Frontend</h5>
+                            <div class="skills">
+                                <span class="skill"><i class="fab fa-html5"></i> HTML5</span>
+                                <span class="skill"><i class="fab fa-css3-alt"></i> CSS3</span>
+                                <span class="skill"><i class="fab fa-js"></i> JavaScript</span>
+                                <span class="skill"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h5>Backend / Database</h5>
+                            <div class="skills">
+                                <span class="skill"><i class="fab fa-java"></i> Java</span>
+                                <span class="skill"><i class="fab fa-php"></i> PHP</span>
+                                <span class="skill"><i class="fas fa-database"></i> MySQL</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tech-category">
+                            <h5>Tools & Design</h5>
+                            <div class="skills">
+                                <span class="skill"><i class="fab fa-figma"></i> Figma</span>
+                                <span class="skill"><i class="fab fa-git-alt"></i> Git</span>
+                                <span class="skill"><i class="fas fa-code"></i> VS Code</span>
+                                <span class="skill"><i class="fas fa-palette"></i> Graphic Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title">My Education</h2>
+            <div class="education-card">
+                <h3>{{education}}</h3>
+                <p class="institution">{{institution}}</p>
+                <p class="duration">{{duration}}</p>
+                <div class="education-details">
+                    <p>{{educationDetails}}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Technologies Section -->
+    <section class="section" id="tools" style="background-color: #f5f7fa;">
+        <div class="container">
+            <h2 class="section-title">Tools & Technologies</h2>
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" alt="HTML5 logo" width="80" height="80">
+                    <p>HTML5</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" alt="CSS3 logo" width="80" height="80">
+                    <p>CSS3</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="JavaScript logo" width="80" height="80">
+                    <p>JavaScript</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap logo" width="80" height="80">
+                    <p>Bootstrap</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain-wordmark.svg" alt="Java logo" width="80" height="80">
+                    <p>Java</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP logo" width="80" height="80">
+                    <p>PHP</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySQL logo" width="80" height="80">
+                    <p>MySQL</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" alt="Git logo" width="80" height="80">
+                    <p>Git</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" alt="VS Code logo" width="80" height="80">
+                    <p>VS Code</p>
+                </div>
+                <div class="tool-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-plain.svg" alt="Figma logo" width="80" height="80">
+                    <p>Figma</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Skills Section -->
+    <section class="section" id="services" style="background-color: #f5f7fa;">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Frontend Development</h3>
+                    <p>Creating responsive, accessible, and performant websites using HTML, CSS, JavaScript and modern frameworks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Backend Development</h3>
+                    <p>Building server-side applications and APIs with database integration and security considerations.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive user interfaces with attention to user experience principles and accessibility standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Portfolio</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="app">Apps</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://via.placeholder.com/400x300" alt="Project 1" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Home Rental Website</h3>
+                        <p>Built with HTML, CSS, JavaScript</p>
+                        <div class="portfolio-links">
+                            <a href="#" target="_blank" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://via.placeholder.com/400x300" alt="Project 2" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Furniture Dynamic Website</h3>
+                        <p>Built with HTML, CSS, JavaScript, PHP, MySQL</p>
+                        <div class="portfolio-links">
+                            <a href="#" target="_blank" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <img src="https://via.placeholder.com/400x300" alt="Project 3" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>JavaScript Projects Collection</h3>
+                        <p>Collection of JavaScript projects</p>
+                        <div class="portfolio-links">
+                            <a href="#" target="_blank" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" target="_blank" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="background-color: #f5f7fa;">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <p>{{location}}</p>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <p>{{email}}</p>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <p>{{phone}}</p>
+                        </div>
+                    </div>
+                    <h3>Follow Me</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank" class="social-link"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#" target="_blank" class="social-link"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" target="_blank" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" target="_blank" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="whatsappForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="subject" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" id="message" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2024 {{name}} - Portfolio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
